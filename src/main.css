@@ -132,12 +132,15 @@ img {
 nav {
   display: flex;
   justify-content: space-around;
+  align-items: center;
+  padding: 1.5rem 0;
   margin: 1.5rem;
+  font-size: 1.5rem;
 }
 
 .active {
-  background-color: var(--light-green);
   color: var(--green);
+  font-size: 1.8rem;
 }
 
 /* ========== SCROLL TO TOP STYLING ========== */
@@ -369,7 +372,7 @@ nav {
 
 @media (min-width: 768px) {
   #clients .headline-container {
-    margin-top: -210px;
+    margin-top: 0px;
   }
 
   #clients h2 {
@@ -381,7 +384,7 @@ nav {
 
 @media (min-width: 992px) {
   #clients .headline-container {
-    margin-top: -300px;
+    margin-top: 0px;
   }
   #clients h2 {
     letter-spacing: 50px;
