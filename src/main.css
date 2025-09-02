@@ -129,6 +129,17 @@ img {
   vertical-align: middle;
 }
 
+nav {
+  display: flex;
+  justify-content: space-around;
+  margin: 1.5rem;
+}
+
+.active {
+  background-color: var(--light-green);
+  color: var(--green);
+}
+
 /* ========== SCROLL TO TOP STYLING ========== */
 
 #scrollTop {
